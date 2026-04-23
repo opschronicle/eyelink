@@ -1,0 +1,26 @@
+[project]
+name = "eyelink"
+version = "0.1.0"
+description = "Troubleshooting Assistant — Phase 1"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1",
+    "flask-security-too[fsqla]>=5.5",
+    "flask-sqlalchemy>=3.1",
+    "flask-wtf>=1.2",
+    "python-dotenv>=1.0",
+    "bcrypt>=4.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-flask>=1.3",
+]
